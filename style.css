@@ -1338,6 +1338,12 @@ h3 {
     font-size: 0.67rem;
 }
 
+.book-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
 .journey-section {
     overflow: hidden;
 }
