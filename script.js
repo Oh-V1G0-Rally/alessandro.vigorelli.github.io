@@ -116,13 +116,13 @@ const translations = {
         portoThesisText:
             "OMNICAR research project: mechanical redesign, embedded control, ROS2 Jazzy and experimental comparison of motion controllers.",
         openRepository: "Open repository",
-        bookStatus: "First edition · v0",
+        bookStatus: "First edition · v1",
         bookEyebrow: "Autobiography",
         bookTitle: "I miei primi 25 anni",
         bookLead:
             "“Memorie di una ordinaria esistenza” — An autobiographical book reflecting on my first twenty-five years, tracing personal growth, experiences, choices and memories.",
         bookDetailOne:
-            "Autobiography in Italian · 205 pages (version v0, December 2026).",
+            "Autobiography in Italian · 205 pages (version v1, December 2026).",
         bookDetailTwo:
             "Available free of charge in PDF format (2.2 MB) to read online or download.",
         downloadBook: "Download book (PDF)",
@@ -264,13 +264,13 @@ const translations = {
         portoThesisText:
             "Progetto di ricerca OMNICAR: riprogettazione meccanica, controllo embedded, ROS2 Jazzy e confronto sperimentale dei controllori del moto.",
         openRepository: "Apri il repository",
-        bookStatus: "Prima edizione · v0",
+        bookStatus: "Prima edizione · v1",
         bookEyebrow: "Autobiografia",
         bookTitle: "I miei primi 25 anni",
         bookLead:
             "«Memorie di una ordinaria esistenza» — Un racconto autobiografico che ripercorre i miei primi venticinque anni tra crescita personale, esperienze, scelte e ricordi.",
         bookDetailOne:
-            "Autobiografia in lingua italiana · 205 pagine (versione v0, dicembre 2026).",
+            "Autobiografia in lingua italiana · 205 pagine (versione v1, dicembre 2026).",
         bookDetailTwo:
             "Disponibile gratuitamente in formato PDF (2,2 MB) per la lettura online o il download.",
         downloadBook: "Scarica il libro (PDF)",
